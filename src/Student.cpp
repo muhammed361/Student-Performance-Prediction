@@ -16,3 +16,24 @@ void Student::displayInfo(){
 void Student::setName(string n){
     name =n;
 }
+
+
+void Student::Setstudyhours(int h){
+    studyHours = h;
+}
+
+void Student::SetAttendance(float a){
+    attendance = a;
+}
+
+string Student::getname(){
+    return name;
+}
+
+int Student::getstudyHours(){
+    return studyHours;
+}
+
+float Student::getAttendance(){
+    return attendance;
+}
