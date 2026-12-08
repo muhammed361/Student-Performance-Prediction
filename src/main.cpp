@@ -6,6 +6,8 @@
 using namespace std;
 
 int main() {
+       int totalHours=0;
+       float average=0;
 
     
     Student ob1("Muhammed", 45, 50);
@@ -14,6 +16,8 @@ int main() {
     ob1.setName("Bilal");
     ob1.Setstudyhours(60);
     ob1.SetAttendance(85);
+    //vector
+
     vector<Student> students;
 
     
@@ -33,6 +37,14 @@ int main() {
     for (Student s : students) {
     s.displayInfo();
     }
-    return 0;
+    
+    for (int i=0; i<students.size(); i++){
+     totalHours += students[i].getstudyHours();
+     
+    }
+    cout<<"total study Hours : "<< totalHours<<endl;
+     average = static_cast<float>(totalHours) / students.size();
+     cout<<"studnets average : " <<average;
+  
     }
 
