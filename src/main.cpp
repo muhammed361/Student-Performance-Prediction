@@ -31,10 +31,10 @@ int main() {
     cout << "Number of students: "
          << students.size() << endl;
 
-    // Display students information
+    /* Display students information
     for (Student s : students) {
         s.displayInfo();
-    }
+    }*/
 
     // Calculate total study hours
     for (int i = 0; i < students.size(); i++) {
