@@ -6,45 +6,64 @@
 using namespace std;
 
 int main() {
-       int totalHours=0;
-       float average=0;
 
-    
+    int totalHours = 0;
+    float average = 0;
+    float totalAttendance = 0;
+    float averageAttendance = 0;
+
     Student ob1("Muhammed", 45, 50);
 
-    
     ob1.setName("Bilal");
     ob1.Setstudyhours(60);
     ob1.SetAttendance(85);
-    //vector
 
+    // Create vector
     vector<Student> students;
 
-    
     students.push_back(ob1);
 
-    
     Student ob2("Ahmad", 40, 70);
 
-    
     students.push_back(ob2);
 
-    
+    // Display number of students
     cout << "Number of students: "
          << students.size() << endl;
 
-    
+    // Display students information
     for (Student s : students) {
-    s.displayInfo();
+        s.displayInfo();
     }
-    
-    for (int i=0; i<students.size(); i++){
-     totalHours += students[i].getstudyHours();
-     
+
+    // Calculate total study hours
+    for (int i = 0; i < students.size(); i++) {
+        totalHours += students[i].getstudyHours();
     }
-    cout<<"total study Hours : "<< totalHours<<endl;
-     average = static_cast<float>(totalHours) / students.size();
-     cout<<"studnets average : " <<average;
-  
+
+    cout << "Total study hours: "
+         << totalHours << endl;
+
+    // Calculate average study hours
+    average = static_cast<float>(totalHours) / students.size();
+
+    cout << "Students average study hours: "
+         << average << endl;
+
+    // Calculate total attendance
+    for (int i = 0; i < students.size(); i++) {
+        totalAttendance += students[i].getAttendance();
     }
+
+    cout << "Total attendance: "
+         << totalAttendance << endl;
+
+    // **calculate average attendance
+    averageAttendance = totalAttendance / students.size();
+
+    cout << "Average attendance: "
+         << averageAttendance << "%" << endl;
+
+    return 0;
+}
 
