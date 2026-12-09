@@ -11,6 +11,7 @@ int main() {
     float average = 0;
     float totalAttendance = 0;
     float averageAttendance = 0;
+    string name;
 
     Student ob1("Muhammed", 45, 50);
 
@@ -44,7 +45,7 @@ int main() {
     cout << "Total study hours: "
          << totalHours << endl;
 
-    // Calculate average study hours
+    // Calculate average studyhours
     average = static_cast<float>(totalHours) / students.size();
 
     cout << "Students average study hours: "
@@ -64,6 +65,25 @@ int main() {
     cout << "Average attendance: "
          << averageAttendance << "%" << endl;
 
+         //searching methoood
+         cout<<"Enter a name\n";
+         cin>>name;
+        bool found = false;
+
+for (int i = 0; i < students.size(); i++) {
+    if (students[i].getname() == name) {
+        students[i].displayInfo();
+        found = true;
+    }
+}
+
+if (found) {
+
+}
+else {
+    cout << "Unable to find student" << endl;
+}
+         
     return 0;
 }
 
