@@ -84,4 +84,5 @@ if (choice >= 1 && choice <= students.size()) {
 else {
     cout << "Invalid choice!" << endl;
 }
+}
 
