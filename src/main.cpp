@@ -65,26 +65,23 @@ int main() {
     cout << "Average attendance: "
          << averageAttendance << "%" << endl;
 
-         //searching methoood
-         cout<<"Enter a name\n";
-         cin>>name;
-        bool found = false;
+    // Display student list
+cout << "\nChoose a student:\n";
 
 for (int i = 0; i < students.size(); i++) {
-    if (students[i].getname() == name) {
-        students[i].displayInfo();
-        found = true;
-    }
+    cout << i + 1 << ". " << students[i].getname() << endl;
 }
 
-if (found) {
+// Get user choice
+int choice;
+cout << "Enter student number: ";
+cin >> choice;
 
+// Display selected student
+if (choice >= 1 && choice <= students.size()) {
+    students[choice - 1].displayInfo();
 }
 else {
-    cout << "Unable to find student" << endl;
+    cout << "Invalid choice!" << endl;
 }
-         
-    return 0;
-}
-//main commern
 
